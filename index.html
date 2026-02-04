@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Sorry 😔</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #ffe6e6;
+      padding-top: 80px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .yes { background: #ff4d4d; color: white; }
+    .no { background: #333; color: white; }
+  </style>
+</head>
+<body>
+
+<h2 id="text">Aap naraz ho? 😔</h2>
+
+<button onclick="showOptions()">Click here</button>
+
+<div id="options" style="display:none;">
+  <br><br>
+  <button class="yes" onclick="yesClick()">Yes</button>
+  <button class="no" onclick="noClick()">No</button>
+</div>
+
+<script>
+function showOptions() {
+  document.getElementById("options").style.display = "block";
+}
+
+function yesClick() {
+  let msg = "";
+  for(let i=0;i<50;i++){
+    msg += "Sorry ❤️ ";
+  }
+  msg += "<br><br>Ab maan jao na 🙏";
+  document.body.innerHTML = "<h2>" + msg + "</h2>";
+}
+
+function noClick() {
+  document.body.innerHTML = "<h1>I LOVE YOU ❤️</h1>";
+}
+</script>
+
+</body>
+</html>
